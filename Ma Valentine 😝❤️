@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Pour ma Valentine ❤️</title>
+<style>
+body {
+    background: linear-gradient(to right, #ff758c, #ff7eb3);
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    padding-top: 100px;
+    color: white;
+}
+h1 {
+    font-size: 40px;
+}
+h2 {
+    font-weight: normal;
+}
+button {
+    font-size: 20px;
+    padding: 12px 25px;
+    margin: 20px;
+    border-radius: 15px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+#yes {
+    background-color: #ffffff;
+    color: #ff4d6d;
+}
+#yes:hover {
+    transform: scale(1.1);
+}
+#no {
+    background-color: #ff4d6d;
+    color: white;
+    position: absolute;
+}
+</style>
+</head>
+<body>
+
+<h1>Audrey 💕</h1>
+<h2>Est-ce que tu veux être ma Valentine ? 💘</h2>
+
+<button id="yes" onclick="alert('Alors prépare-toi… parce que je compte bien te gâter ❤️')">
+Ouiii 💖
+</button>
+
+<button id="no" onmouseover="moveButton()">Non 😅</button>
+
+<script>
+function moveButton() {
+    var button = document.getElementById("no");
+    button.style.top = Math.random() * window.innerHeight + "px";
+    button.style.left = Math.random() * window.innerWidth + "px";
+}
+</script>
+
+</body>
+</html>
